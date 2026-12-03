@@ -9,6 +9,7 @@
     "prebuild": "node scripts/w8json.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "pretest": "node scripts/w8json.mjs",
     "test": "vitest run",
     "smoke": "node scripts/smoke.mjs"
   },
